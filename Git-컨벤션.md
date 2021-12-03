@@ -6,6 +6,8 @@
         - `develop` : 개발 단계에서 개발 서버로 배포되는 브랜치 (default)
         - `feature/1-user-login` : 개인이 맡은 기능을 구현하는 브랜치
 
+<br>
+
 ## Issue 규칙
 
 
@@ -17,11 +19,10 @@
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/da8fff4d-d1ef-45b0-aa47-bd73bc6fbf6f/Untitled.png)
     
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/608c33e9-424f-4a90-89ce-1cff4ef0996e/Untitled.png)
-    
+
+<br>
 
 ## Commit message 규칙
-
----
 
 1. 사람들이 가장 많이 사용하는 prefix를 사용하도록 해요 **(총 7개)**
 
@@ -40,3 +41,5 @@
 ```java
 feat: 어쩌구 기능 구현 (#1)
 ```
+
+<br>
