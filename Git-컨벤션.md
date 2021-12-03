@@ -16,9 +16,8 @@
 - 이슈를 생성할 때 **Assignees**를 잊지마세요!
     - 누가 생성한 이슈인지 바로 확인할 수 있도록 항상 Assignees를 달아주도록 해요
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/da8fff4d-d1ef-45b0-aa47-bd73bc6fbf6f/Untitled.png)
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/608c33e9-424f-4a90-89ce-1cff4ef0996e/Untitled.png)
+
+
 
 <br>
 
