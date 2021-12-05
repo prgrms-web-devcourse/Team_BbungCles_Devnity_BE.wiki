@@ -1,4 +1,3 @@
-# GitHub Convention
 > 원활한 협업을 위해 GitHub컨벤션을 정해요
 
 <br>
