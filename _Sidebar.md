@@ -1,4 +1,4 @@
-### 뿡들의 협업
+#### 협업 규칙
 
-GitHub Convention
+[GitHub Convention]()
 
