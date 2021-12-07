@@ -74,6 +74,7 @@ feature/user-2
 
 ### 생성시
 
+- PR 생성 전 자신의 브랜치에 develop 브랜치를 rebase 해주어 conflict를 해결합니다.
 - 이슈 규칙과 동일하게 **Assignees**와 **Labels**을 달아주어야 합니다.
 - PR 제목은 `[도메인-이슈번호] 제목`으로 지어주세요! (prefix는 feature 브랜치명과 동일해요.)
 
