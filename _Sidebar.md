@@ -5,8 +5,8 @@
 
 ### 🤝 협업 규칙
 
-- [GitHub Convention](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/GitHub-Convention)
-- [Coding Convention](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/Coding-Convention)
+- [GitHub 컨벤션](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/GitHub-Convention)
+- [코딩 컨벤션](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 🏃‍♂️ 스프린트
 
