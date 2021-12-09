@@ -1,4 +1,4 @@
-<br>
+# Devnity Wiki
 
 ## 📝 프로젝트 설계
 
@@ -17,5 +17,4 @@
 - [3회차](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/3%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [4회차](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_BE/wiki/4%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
-<br>
 
